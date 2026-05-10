@@ -1,5 +1,7 @@
-import 'package:assignment4/views/dashboard_view.dart';
+// lib/app.dart
+
 import 'package:flutter/material.dart';
+import 'package:assignment4/views/dashboard_view.dart'; 
 
 class App extends StatelessWidget {
   const App({super.key});
@@ -8,7 +10,12 @@ class App extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-      home: DashboardView()
+      title: 'Assignment 4',
+      theme: ThemeData(
+        colorSchemeSeed: const Color(0xFF1565C0),
+        useMaterial3: true,
+      ),
+      home: const DashboardView(),
     );
   }
 }
